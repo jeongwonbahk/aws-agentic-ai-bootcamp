@@ -1,0 +1,7 @@
+배포 정보 (Thu Jul  2 21:23:25 KST 2026)
+웹사이트 URL: http://chinese-menu-<ACCOUNT_ID>.s3-website-us-east-1.amazonaws.com
+API 엔드포인트: https://<API_ID>.execute-api.us-east-1.amazonaws.com/prod/chat
+DynamoDB 테이블: chinese-menu-chat-history
+Lambda 함수: chinese-menu-agent
+AWS 계정: <ACCOUNT_ID>
+리전: us-east-1

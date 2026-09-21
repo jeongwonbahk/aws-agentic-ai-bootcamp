@@ -1,0 +1,546 @@
+[
+  {
+    "id": "bruschetta",
+    "name": "브루스케타",
+    "price": 9000,
+    "category": "애피타이저",
+    "description": "구운 바게트에 토마토와 바질, 올리브오일을 올린 요리",
+    "image": "/images/bruschetta.jpeg",
+    "allergens": [
+      "밀",
+      "우유"
+    ],
+    "spicy": 0,
+    "tags": [
+      "인기",
+      "채식가능"
+    ]
+  },
+  {
+    "id": "caprese",
+    "name": "카프레제",
+    "price": 12000,
+    "category": "애피타이저",
+    "description": "토마토와 모짜렐라, 바질 페스토를 곁들인 샐러드형 애피타이저",
+    "image": "/images/caprese.jpeg",
+    "allergens": [
+      "우유",
+      "잣"
+    ],
+    "spicy": 0,
+    "tags": [
+      "채식",
+      "인기"
+    ]
+  },
+  {
+    "id": "garlic-shrimp",
+    "name": "갈릭 쉬림프",
+    "price": 16000,
+    "category": "애피타이저",
+    "description": "마늘 버터에 볶아낸 통통한 새우 요리",
+    "image": "/images/garlic-shrimp.jpeg",
+    "allergens": [
+      "갑각류",
+      "우유"
+    ],
+    "spicy": 1,
+    "tags": [
+      "인기",
+      "해물"
+    ]
+  },
+  {
+    "id": "burrata",
+    "name": "부라타 치즈",
+    "price": 18000,
+    "category": "애피타이저",
+    "description": "부드러운 부라타 치즈에 루꼴라와 발사믹 글레이즈를 곁들인 요리",
+    "image": "/images/burrata.jpeg",
+    "allergens": [
+      "우유"
+    ],
+    "spicy": 0,
+    "tags": [
+      "채식",
+      "고급"
+    ]
+  },
+  {
+    "id": "mushroom-soup",
+    "name": "크림 버섯 수프",
+    "price": 8000,
+    "category": "수프",
+    "description": "양송이버섯을 곱게 갈아 만든 부드러운 크림 수프",
+    "image": "/images/mushroom-soup.jpeg",
+    "allergens": [
+      "우유",
+      "밀"
+    ],
+    "spicy": 0,
+    "tags": [
+      "채식"
+    ]
+  },
+  {
+    "id": "lobster-bisque",
+    "name": "랍스터 비스크",
+    "price": 15000,
+    "category": "수프",
+    "description": "랍스터 껍데기를 우려낸 진하고 고소한 크림 수프",
+    "image": "/images/lobster-bisque.jpeg",
+    "allergens": [
+      "갑각류",
+      "우유"
+    ],
+    "spicy": 0,
+    "tags": [
+      "고급",
+      "해물"
+    ]
+  },
+  {
+    "id": "caesar-salad",
+    "name": "시저 샐러드",
+    "price": 11000,
+    "category": "샐러드",
+    "description": "로메인 상추에 시저 드레싱과 파마산, 크루통을 곁들인 샐러드",
+    "image": "/images/caesar-salad.jpeg",
+    "allergens": [
+      "우유",
+      "밀",
+      "계란"
+    ],
+    "spicy": 0,
+    "tags": [
+      "인기"
+    ]
+  },
+  {
+    "id": "beet-ricotta-salad",
+    "name": "리코타 비트 샐러드",
+    "price": 13000,
+    "category": "샐러드",
+    "description": "구운 비트와 리코타 치즈, 호두를 곁들인 건강한 샐러드",
+    "image": "/images/beet-ricotta-salad.jpeg",
+    "allergens": [
+      "우유",
+      "호두"
+    ],
+    "spicy": 0,
+    "tags": [
+      "채식",
+      "건강"
+    ]
+  },
+  {
+    "id": "aglio-olio",
+    "name": "알리오 올리오",
+    "price": 13000,
+    "category": "파스타",
+    "description": "마늘과 올리브오일로 담백하게 볶아낸 오일 파스타",
+    "image": "/images/aglio-olio.jpeg",
+    "allergens": [
+      "밀"
+    ],
+    "spicy": 1,
+    "tags": [
+      "채식가능"
+    ]
+  },
+  {
+    "id": "carbonara",
+    "name": "크림 까르보나라",
+    "price": 16000,
+    "category": "파스타",
+    "description": "베이컨과 계란, 파마산으로 만든 정통 이탈리안 크림 파스타",
+    "image": "/images/carbonara.jpeg",
+    "allergens": [
+      "밀",
+      "계란",
+      "우유",
+      "돼지고기"
+    ],
+    "spicy": 0,
+    "tags": [
+      "인기"
+    ]
+  },
+  {
+    "id": "meatball-pasta",
+    "name": "토마토 미트볼 파스타",
+    "price": 15000,
+    "category": "파스타",
+    "description": "다진 소고기 미트볼을 넣은 토마토 소스 파스타",
+    "image": "/images/meatball-pasta.jpeg",
+    "allergens": [
+      "밀",
+      "쇠고기",
+      "계란",
+      "대두"
+    ],
+    "spicy": 0,
+    "tags": [
+      "인기"
+    ]
+  },
+  {
+    "id": "rose-shrimp-pasta",
+    "name": "로제 새우 파스타",
+    "price": 17000,
+    "category": "파스타",
+    "description": "크림과 토마토를 섞은 로제 소스에 새우를 넣은 파스타",
+    "image": "/images/rose-shrimp-pasta.jpeg",
+    "allergens": [
+      "밀",
+      "갑각류",
+      "우유"
+    ],
+    "spicy": 1,
+    "tags": [
+      "추천",
+      "해물"
+    ]
+  },
+  {
+    "id": "truffle-risotto",
+    "name": "트러플 리조또",
+    "price": 19000,
+    "category": "파스타",
+    "description": "크리미한 리조또에 트러플 오일 향을 더한 요리",
+    "image": "/images/truffle-risotto.jpeg",
+    "allergens": [
+      "우유"
+    ],
+    "spicy": 0,
+    "tags": [
+      "고급",
+      "채식가능"
+    ]
+  },
+  {
+    "id": "tenderloin-steak",
+    "name": "안심 스테이크",
+    "price": 32000,
+    "category": "메인",
+    "description": "부드러운 안심 스테이크에 레드와인 소스를 곁들인 요리",
+    "image": "/images/tenderloin-steak.jpeg",
+    "allergens": [
+      "쇠고기",
+      "우유"
+    ],
+    "spicy": 0,
+    "tags": [
+      "인기",
+      "고급"
+    ]
+  },
+  {
+    "id": "bbq-pork-ribs",
+    "name": "폭립 바비큐",
+    "price": 26000,
+    "category": "메인",
+    "description": "훈연한 폭립에 달콤한 바비큐 소스를 발라 구운 요리",
+    "image": "/images/bbq-pork-ribs.jpeg",
+    "allergens": [
+      "돼지고기",
+      "대두"
+    ],
+    "spicy": 1,
+    "tags": [
+      "인기"
+    ]
+  },
+  {
+    "id": "roast-chicken",
+    "name": "로스트 치킨",
+    "price": 22000,
+    "category": "메인",
+    "description": "허브를 곁들여 은은한 향으로 구운 통 치킨 요리",
+    "image": "/images/roast-chicken.jpeg",
+    "allergens": [
+      "닭고기"
+    ],
+    "spicy": 0,
+    "tags": [
+      "담백"
+    ]
+  },
+  {
+    "id": "salmon-steak",
+    "name": "연어 스테이크",
+    "price": 24000,
+    "category": "메인",
+    "description": "겉은 바삭하고 속은 촉촉하게 구운 연어 스테이크",
+    "image": "/images/salmon-steak.jpeg",
+    "allergens": [],
+    "spicy": 0,
+    "tags": [
+      "건강",
+      "해물"
+    ]
+  },
+  {
+    "id": "lamb-rack",
+    "name": "양갈비 로스트",
+    "price": 34000,
+    "category": "메인",
+    "description": "허브 크러스트를 입혀 오븐에 구운 양갈비 요리",
+    "image": "/images/lamb-rack.jpeg",
+    "allergens": [
+      "밀"
+    ],
+    "spicy": 0,
+    "tags": [
+      "고급",
+      "2인이상"
+    ]
+  },
+  {
+    "id": "tiramisu",
+    "name": "티라미수",
+    "price": 9000,
+    "category": "디저트",
+    "description": "마스카포네 크림과 커피를 층층이 쌓은 이탈리안 디저트",
+    "image": "/images/tiramisu.jpeg",
+    "allergens": [
+      "우유",
+      "계란",
+      "밀"
+    ],
+    "spicy": 0,
+    "tags": [
+      "인기"
+    ]
+  },
+  {
+    "id": "creme-brulee",
+    "name": "크렘 브륄레",
+    "price": 8500,
+    "category": "디저트",
+    "description": "바삭한 캐러멜 층 아래 부드러운 커스터드 크림 디저트",
+    "image": "/images/creme-brulee.jpeg",
+    "allergens": [
+      "우유",
+      "계란"
+    ],
+    "spicy": 0,
+    "tags": [
+      "추천"
+    ]
+  },
+  {
+    "id": "chocolate-lava-cake",
+    "name": "초콜릿 라바 케이크",
+    "price": 9500,
+    "category": "디저트",
+    "description": "자르면 진한 초콜릿이 흘러나오는 따뜻한 케이크",
+    "image": "/images/chocolate-lava-cake.jpeg",
+    "allergens": [
+      "밀",
+      "계란",
+      "우유",
+      "대두"
+    ],
+    "spicy": 0,
+    "tags": [
+      "인기"
+    ]
+  },
+  {
+    "id": "wine-cabernet-sauvignon",
+    "name": "까베르네 소비뇽",
+    "price": 55000,
+    "category": "와인",
+    "description": "타닌이 강하고 블랙베리 향이 진한 풀바디 레드 와인",
+    "image": "/images/wine-cabernet-sauvignon.jpeg",
+    "allergens": [
+      "아황산류"
+    ],
+    "spicy": 0,
+    "tags": [
+      "레드",
+      "풀바디",
+      "추천"
+    ],
+    "type": "레드",
+    "abv": 13.5,
+    "pairing": "스테이크·양갈비와 잘 어울려요"
+  },
+  {
+    "id": "wine-pinot-noir",
+    "name": "피노 누아",
+    "price": 62000,
+    "category": "와인",
+    "description": "체리와 흙내음이 부드럽게 어우러진 라이트~미디엄 바디 레드 와인",
+    "image": "/images/wine-pinot-noir.jpeg",
+    "allergens": [
+      "아황산류"
+    ],
+    "spicy": 0,
+    "tags": [
+      "레드",
+      "미디엄바디"
+    ],
+    "type": "레드",
+    "abv": 13,
+    "pairing": "연어 스테이크·로스트 치킨과 잘 어울려요"
+  },
+  {
+    "id": "wine-merlot",
+    "name": "메를로",
+    "price": 48000,
+    "category": "와인",
+    "description": "부드러운 타닌과 플럼 향이 특징인 마시기 편한 레드 와인",
+    "image": "/images/wine-merlot.jpeg",
+    "allergens": [
+      "아황산류"
+    ],
+    "spicy": 0,
+    "tags": [
+      "레드",
+      "미디엄바디",
+      "인기"
+    ],
+    "type": "레드",
+    "abv": 13.5,
+    "pairing": "폭립 바비큐·토마토 미트볼 파스타와 잘 어울려요"
+  },
+  {
+    "id": "wine-chardonnay",
+    "name": "샤르도네",
+    "price": 50000,
+    "category": "와인",
+    "description": "오크 숙성으로 버터와 바닐라 향이 풍부한 풀바디 화이트 와인",
+    "image": "/images/wine-chardonnay.jpeg",
+    "allergens": [
+      "아황산류"
+    ],
+    "spicy": 0,
+    "tags": [
+      "화이트",
+      "풀바디",
+      "추천"
+    ],
+    "type": "화이트",
+    "abv": 13,
+    "pairing": "크림 까르보나라·랍스터 비스크와 잘 어울려요"
+  },
+  {
+    "id": "wine-sauvignon-blanc",
+    "name": "소비뇽 블랑",
+    "price": 42000,
+    "category": "와인",
+    "description": "상큼한 산도와 시트러스 향이 매력적인 라이트 화이트 와인",
+    "image": "/images/wine-sauvignon-blanc.jpeg",
+    "allergens": [
+      "아황산류"
+    ],
+    "spicy": 0,
+    "tags": [
+      "화이트",
+      "라이트바디",
+      "인기"
+    ],
+    "type": "화이트",
+    "abv": 12.5,
+    "pairing": "샐러드·해산물 요리와 잘 어울려요"
+  },
+  {
+    "id": "wine-riesling",
+    "name": "리슬링",
+    "price": 45000,
+    "category": "와인",
+    "description": "은은한 단맛과 꽃향이 매력적인 미디엄 바디 화이트 와인",
+    "image": "/images/wine-riesling.jpeg",
+    "allergens": [
+      "아황산류"
+    ],
+    "spicy": 0,
+    "tags": [
+      "화이트",
+      "미디엄바디"
+    ],
+    "type": "화이트",
+    "abv": 11,
+    "pairing": "매콤한 요리·치즈와 잘 어울려요"
+  },
+  {
+    "id": "wine-moscato-dasti",
+    "name": "모스카토 다스티",
+    "price": 38000,
+    "category": "와인",
+    "description": "달콤하고 청량감 있는 저도수 스파클링 와인",
+    "image": "/images/wine-moscato-dasti.jpeg",
+    "allergens": [
+      "아황산류"
+    ],
+    "spicy": 0,
+    "tags": [
+      "스파클링",
+      "디저트와인",
+      "인기"
+    ],
+    "type": "스파클링",
+    "abv": 5.5,
+    "pairing": "티라미수·초콜릿 라바 케이크와 잘 어울려요"
+  },
+  {
+    "id": "wine-prosecco",
+    "name": "프로세코",
+    "price": 46000,
+    "category": "와인",
+    "description": "상쾌한 기포와 은은한 과일향의 이탈리안 스파클링 와인",
+    "image": "/images/wine-prosecco.jpeg",
+    "allergens": [
+      "아황산류"
+    ],
+    "spicy": 0,
+    "tags": [
+      "스파클링",
+      "추천"
+    ],
+    "type": "스파클링",
+    "abv": 11,
+    "pairing": "브루스케타·애피타이저와 잘 어울려요"
+  },
+  {
+    "id": "wine-rose-provence",
+    "name": "로제 와인",
+    "price": 44000,
+    "category": "와인",
+    "description": "산뜻하고 드라이한 프로방스 스타일 로제 와인",
+    "image": "/images/wine-rose-provence.jpeg",
+    "allergens": [
+      "아황산류"
+    ],
+    "spicy": 0,
+    "tags": [
+      "로제",
+      "라이트바디"
+    ],
+    "type": "로제",
+    "abv": 12.5,
+    "pairing": "샐러드·연어 스테이크와 잘 어울려요"
+  },
+  {
+    "id": "wine-port",
+    "name": "포트 와인",
+    "price": 58000,
+    "category": "와인",
+    "description": "달콤하고 묵직한 주정강화 디저트 와인",
+    "image": "/images/wine-port.jpeg",
+    "allergens": [
+      "아황산류"
+    ],
+    "spicy": 0,
+    "tags": [
+      "디저트와인",
+      "풀바디",
+      "고급"
+    ],
+    "type": "디저트",
+    "abv": 19,
+    "pairing": "초콜릿 라바 케이크와 환상의 조합이에요"
+  }
+]
