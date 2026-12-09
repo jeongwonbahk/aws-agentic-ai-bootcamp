@@ -32,6 +32,17 @@ AWS 서버리스(Lambda·API Gateway·DynamoDB·S3)와 생성형 AI(Amazon Bedro
 ### 📝 실습과제 — 개별 실습 과제
 Lambda 핸들러 구현 과제 및 발표자료.
 
+## 수료증 (Certificates)
+
+부트캠프 기간(**2026.06.29 ~ 07.08**) 중 이수한 과정의 수료증입니다. 원본 PDF는 [`certificates/`](certificates/) 폴더에 있으며, 아래 링크를 누르면 GitHub에서 바로 열립니다.
+
+| 과정 | 수료일 | 발급기관 | 수료증 |
+| --- | --- | --- | --- |
+| **Agentic AI Foundations** | 2026.06.29 (1일) | AWS Training and Certification | [PDF](certificates/AWS_Agentic_AI_Foundations_2026-06-29.pdf) |
+| **Developing on AWS** | 2026.07.02 (3일) | AWS Training and Certification | [PDF](certificates/AWS_Developing_on_AWS_2026-07-02.pdf) |
+| **Developing Generative AI Applications on AWS** | 2026.07.06 (1회차, 07.03~07.06) · 2026.07.08 (2회차, 07.07~07.08) | AWS Training and Certification | [1회차 PDF](certificates/AWS_Developing_Generative_AI_Applications_2026-07-06.pdf) · [2회차 PDF](certificates/AWS_Developing_Generative_AI_Applications_2026-07-08.pdf) |
+| **AWS Agent AI 몰입형 인재양성 교육프로그램** | 2026.07.08 (교육기간 06.29~07.08) | 스퀘어네트 주식회사 (Squarenet, powered by AWS) | [PDF](certificates/AWS_Agent_AI_몰입형_인재양성_교육프로그램_수료증_박정원.pdf) |
+
 ## 기술 스택
 `AWS Lambda` · `API Gateway` · `DynamoDB` · `S3` · `Amazon Bedrock (Claude)` · `Strands SDK` · `React` · `Python`
 
